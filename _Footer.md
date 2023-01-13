@@ -1,3 +1,3 @@
 ## Vocabulary Companion
 
-Latest version: none
+**Latest version: none**
